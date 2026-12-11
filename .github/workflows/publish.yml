@@ -45,6 +45,12 @@ jobs:
           PUBLIC_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          # Invited as collaborator on every Instagram post (public username, max 3, comma-separated).
+          IG_COLLABORATORS: simakel
+          # Facebook Page posting is off until the FB_PAGE_ID secret exists; posts dated before FB_START_DATE are never back-filled.
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_ACCESS_TOKEN: ${{ secrets.FB_ACCESS_TOKEN }}
+          FB_START_DATE: '2026-12-12'
           LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
           MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}

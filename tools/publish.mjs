@@ -1,10 +1,15 @@
-// Publishes the oldest due post (publish_on <= today, Europe/Istanbul) to Instagram and LinkedIn.
+// Publishes the oldest due post (publish_on <= today, Europe/Istanbul) to Instagram, a Facebook Page and LinkedIn.
 // One post per run. Platforms without credentials are skipped and reported.
 // Usage: node tools/publish.mjs [--dry-run | --check] [--id <post-id>]
 //   --check verifies the configured credentials with read-only calls and publishes nothing.
 //
 // Env: PUBLIC_BASE_URL (raw URL of this repo's default branch, e.g. https://raw.githubusercontent.com/owner/jurvia-social/main)
 //      IG_USER_ID, IG_ACCESS_TOKEN, IG_API_BASE (default https://graph.instagram.com/v23.0)
+//      IG_COLLABORATORS (optional: comma-separated Instagram usernames, max 3, invited as collaborators on every post)
+//      FB_PAGE_ID (optional: Facebook Page that receives the Instagram images and caption),
+//      FB_ACCESS_TOKEN (default IG_ACCESS_TOKEN; a user token with pages_manage_posts, exchanged for the Page token),
+//      FB_START_DATE (YYYY-MM-DD, default today: older posts are never back-filled to Facebook),
+//      FB_API_BASE (default https://graph.facebook.com/v23.0)
 //      LINKEDIN_ACCESS_TOKEN, LINKEDIN_ORG_ID (optional: company page; without it the token owner's profile),
 //      LINKEDIN_VERSION (default: two months ago, YYYYMM)
 import { readFileSync } from 'node:fs';
@@ -15,14 +20,19 @@ const dryRun = process.argv.includes('--dry-run');
 const checkOnly = process.argv.includes('--check');
 const idArg = process.argv.includes('--id') ? process.argv[process.argv.indexOf('--id') + 1] : null;
 const env = { ...process.env };
-for (const k of ['IG_USER_ID', 'IG_ACCESS_TOKEN', 'LINKEDIN_ORG_ID', 'LINKEDIN_ACCESS_TOKEN']) if (env[k]) env[k] = env[k].trim();
+for (const k of ['IG_USER_ID', 'IG_ACCESS_TOKEN', 'IG_COLLABORATORS', 'FB_PAGE_ID', 'FB_ACCESS_TOKEN', 'FB_START_DATE', 'LINKEDIN_ORG_ID', 'LINKEDIN_ACCESS_TOKEN']) if (env[k]) env[k] = env[k].trim();
 // Instagram-login tokens (IG...) use graph.instagram.com; Facebook/business tokens (EAA...) use graph.facebook.com.
 const igBase = () => (env.IG_API_BASE
   ?? (env.IG_ACCESS_TOKEN?.startsWith('EAA') ? 'https://graph.facebook.com/v23.0' : 'https://graph.instagram.com/v23.0')).replace(/\/$/, '');
+const fbBase = () => (env.FB_API_BASE ?? 'https://graph.facebook.com/v23.0').replace(/\/$/, '');
+const fbUserToken = () => env.FB_ACCESS_TOKEN || env.IG_ACCESS_TOKEN;
+const igCollaborators = (env.IG_COLLABORATORS ?? '').split(',').map((u) => u.trim().replace(/^@/, '')).filter(Boolean);
+if (igCollaborators.length > 3) throw new Error('IG_COLLABORATORS: Instagram allows at most 3 collaborators');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const platforms = {
   instagram: Boolean(env.IG_USER_ID && env.IG_ACCESS_TOKEN),
+  facebook: Boolean(env.FB_PAGE_ID && fbUserToken()),
   // With LINKEDIN_ORG_ID posts go to the company page, otherwise to the token owner's personal profile.
   linkedin: Boolean(env.LINKEDIN_ACCESS_TOKEN),
 };
@@ -53,18 +63,51 @@ async function publishInstagram(post, imageUrls) {
     }
     throw new Error(`instagram container ${id}: timed out`);
   };
+  // Collaborators go on the feed image or the parent carousel container, never on carousel children.
+  const collab = igCollaborators.length ? { collaborators: JSON.stringify(igCollaborators) } : {};
   let creation;
   if (imageUrls.length === 1) {
-    creation = await create({ image_url: imageUrls[0], caption: post.instagram.caption });
+    creation = await create({ image_url: imageUrls[0], caption: post.instagram.caption, ...collab });
   } else {
     const children = [];
     for (const url of imageUrls) children.push(await create({ image_url: url, is_carousel_item: 'true' }));
     for (const c of children) await waitReady(c);
-    creation = await create({ media_type: 'CAROUSEL', children: children.join(','), caption: post.instagram.caption });
+    creation = await create({ media_type: 'CAROUSEL', children: children.join(','), caption: post.instagram.caption, ...collab });
   }
   await waitReady(creation);
   const { body } = await call(`${base}/${ig}/media_publish`, { method: 'POST', body: form({ creation_id: creation }) }, 'instagram publish');
   return { media_id: body.id };
+}
+
+// ---------- Facebook Page (same images and caption as Instagram) ----------
+async function facebookPageToken() {
+  const q = new URLSearchParams({ fields: 'name,access_token', access_token: fbUserToken() });
+  const { body } = await call(`${fbBase()}/${env.FB_PAGE_ID}?${q}`, {}, 'facebook page token');
+  if (!body.access_token) throw new Error('facebook: no Page access token returned (token needs pages_show_list and pages_manage_posts on this Page)');
+  return { token: body.access_token, name: body.name };
+}
+// Instagram captions say "Link profilde."; on Facebook the link itself can be posted instead.
+const facebookCaption = (caption, link) => (/Link profilde\./.test(caption)
+  ? caption.replace(/Link profilde\./, link) : `${caption}\n\n${link}`);
+async function publishFacebook(post, imageUrls, link) {
+  const base = fbBase();
+  const page = env.FB_PAGE_ID;
+  const { token } = await facebookPageToken();
+  const form = (o) => new URLSearchParams({ ...o, access_token: token });
+  const message = facebookCaption(post.instagram.caption, link);
+  if (imageUrls.length === 1) {
+    const { body } = await call(`${base}/${page}/photos`, { method: 'POST', body: form({ url: imageUrls[0], caption: message }) }, 'facebook photo');
+    return { post_id: body.post_id ?? body.id };
+  }
+  // Multi-photo post: upload unpublished photos, then attach them to one feed post.
+  const media = [];
+  for (const url of imageUrls) {
+    const { body } = await call(`${base}/${page}/photos`, { method: 'POST', body: form({ url, published: 'false' }) }, 'facebook photo upload');
+    media.push(body.id);
+  }
+  const attached = Object.fromEntries(media.map((id, i) => [`attached_media[${i}]`, JSON.stringify({ media_fbid: id })]));
+  const { body } = await call(`${base}/${page}/feed`, { method: 'POST', body: form({ message, ...attached }) }, 'facebook feed post');
+  return { post_id: body.id };
 }
 
 // ---------- LinkedIn (Posts API as organization) ----------
@@ -130,6 +173,13 @@ async function checkCredentials() {
       console.log(`✓ instagram: @${body.username} (id ${body.id}) via ${new URL(base).host}`);
     } catch (e) { ok = false; console.error(`✗ instagram: ${e.message}`); }
   } else console.log('- instagram: no credentials');
+  if (igCollaborators.length) console.log(`  instagram collaborators: ${igCollaborators.map((u) => '@' + u).join(', ')}`);
+  if (platforms.facebook) {
+    try {
+      const { name } = await facebookPageToken();
+      console.log(`✓ facebook: page "${name}" (id ${env.FB_PAGE_ID}), posts from ${fbStart}`);
+    } catch (e) { ok = false; console.error(`✗ facebook: ${e.message}`); }
+  } else console.log('- facebook: not configured (FB_PAGE_ID)');
   if (platforms.linkedin) {
     try {
       const { body } = await call(`${LI_BASE.replace(/\/rest$/, '')}/v2/userinfo`, {
@@ -142,14 +192,15 @@ async function checkCredentials() {
 }
 
 // ---------- main ----------
+const today = todayIstanbul();
+const fbStart = env.FB_START_DATE || today;
 if (checkOnly) process.exit((await checkCredentials()) ? 0 : 1);
 
 const state = loadState();
-const today = todayIstanbul();
 const posts = loadPosts();
 const MAX_ATTEMPTS = 3; // after this a platform is given up for that post so the queue keeps moving
 const pending = (p) => Object.entries(platforms)
-  .filter(([k, on]) => on && !state.posts[p.id]?.[k] && (state.posts[p.id]?.[`${k}_attempts`] ?? 0) < MAX_ATTEMPTS)
+  .filter(([k, on]) => on && !(k === 'facebook' && p.publish_on < fbStart) && !state.posts[p.id]?.[k] && (state.posts[p.id]?.[`${k}_attempts`] ?? 0) < MAX_ATTEMPTS)
   .map(([k]) => k);
 const due = idArg ? posts.filter((p) => p.id === idArg)
   : posts.filter((p) => p.publish_on <= today && (dryRun ? !state.posts[p.id] : pending(p).length));
@@ -158,7 +209,7 @@ const queued = posts.filter((p) => p.publish_on > today).length;
 
 if (!Object.values(platforms).some(Boolean) && !dryRun) {
   // Not set up yet: warn instead of failing so scheduled runs do not send error e-mails.
-  console.log('::warning::No platform credentials configured (IG_* or LINKEDIN_*). Nothing published.');
+  console.log('::warning::No platform credentials configured (IG_*, FB_* or LINKEDIN_*). Nothing published.');
   process.exit(0);
 }
 if (!post) {
@@ -172,19 +223,23 @@ const base = (env.PUBLIC_BASE_URL ?? '').replace(/\/$/, '');
 const imageUrls = files.map((f) => `${base}/queue/${post.folder}/${f}`);
 const imagePaths = files.map((f) => join(post.dir, f));
 const liLink = buildLink(post, 'linkedin');
+const fbLink = buildLink(post, 'facebook');
 
 if (dryRun) {
   console.log(JSON.stringify({ today, post: post.id, platforms, imageUrls, linkedinLink: liLink,
-    instagramCaption: post.instagram.caption, linkedinCommentary: toLittleText(post.linkedin.text.replace('{link}', liLink)) }, null, 2));
+    instagramCaption: post.instagram.caption, instagramCollaborators: igCollaborators,
+    facebookFrom: fbStart, facebookMessage: facebookCaption(post.instagram.caption, fbLink), linkedinCommentary: toLittleText(post.linkedin.text.replace('{link}', liLink)) }, null, 2));
   process.exit(0);
 }
-if (platforms.instagram && !base) throw new Error('PUBLIC_BASE_URL is required for Instagram');
+if ((platforms.instagram || platforms.facebook) && !base) throw new Error('PUBLIC_BASE_URL is required for Instagram');
 
 const record = (state.posts[post.id] ??= {});
 let failed = false;
 for (const name of pending(post)) {
   try {
-    const result = name === 'instagram' ? await publishInstagram(post, imageUrls) : await publishLinkedIn(post, imagePaths, liLink);
+    const result = name === 'instagram' ? await publishInstagram(post, imageUrls)
+      : name === 'facebook' ? await publishFacebook(post, imageUrls, fbLink)
+        : await publishLinkedIn(post, imagePaths, liLink);
     record[name] = { ...result, published_at: new Date().toISOString() };
     console.log(`✓ ${name}: ${post.id} ${JSON.stringify(result)}`);
   } catch (e) {
