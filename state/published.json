@@ -308,6 +308,11 @@
       "linkedin": {
         "post_urn": "urn:li:share:7537116626412982272",
         "published_at": "2026-12-11T11:30:37.043Z"
+      },
+      "youtube": {
+        "video_id": "Vp6hTuxfFog",
+        "privacy": "unlisted",
+        "published_at": "2026-12-11T15:53:59.850Z"
       }
     }
   }
