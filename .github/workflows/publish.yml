@@ -30,6 +30,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      YT_ON: ${{ secrets.YT_REFRESH_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,6 +42,9 @@ jobs:
           node-version: 22
       - run: npm test
       - run: node tools/lint.mjs --images
+      - name: Install ffmpeg for YouTube Shorts
+        if: env.YT_ON == 'true'
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - name: Publish due post
         env:
           PUBLIC_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.ref_name }}
@@ -53,6 +58,13 @@ jobs:
           FB_START_DATE: '2026-12-12'
           LINKEDIN_ORG_ID: ${{ secrets.LINKEDIN_ORG_ID }}
           LINKEDIN_ACCESS_TOKEN: ${{ secrets.LINKEDIN_ACCESS_TOKEN }}
+          # YouTube Shorts are off until the three YT_* secrets exist. Without the YT_START_DATE variable only
+          # the post due on the day of the run is uploaded, so the channel is never back-filled.
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_START_DATE: ${{ vars.YT_START_DATE }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
           MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'publish' }}
           POST_ID: ${{ inputs.post_id }}
         run: |

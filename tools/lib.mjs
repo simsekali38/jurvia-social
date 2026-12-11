@@ -66,3 +66,20 @@ export function toLittleText(text) {
     return escaped.replace(/\\#(?=[\p{L}\p{N}])/gu, '#');
   }).join('');
 }
+
+// Instagram captions say "Link profilde."; where a link can be posted (Facebook, YouTube) it replaces that line.
+export function captionWithLink(caption, link) {
+  return /Link profilde\./.test(caption) ? caption.replace(/Link profilde\./, link) : `${caption}\n\n${link}`;
+}
+
+/** Title, description and tags for the YouTube Short of a post. YouTube rejects < and > in title and description. */
+export function youtubeMetadata(post, link) {
+  const clean = (s) => s.replace(/[<>]/g, '');
+  const first = post.slides.find((s) => s.headline)?.headline ?? post.id;
+  let title = clean(first.replace(/\*/g, '').replace(/\s*\n\s*/g, ' ').replace(/\s+/g, ' ').trim());
+  if (title.length > 90) title = `${title.slice(0, 89).trimEnd()}…`;
+  title = `${title} #Shorts`;
+  const description = clean(captionWithLink(post.instagram.caption, link));
+  const tags = ['Jurvia', ...new Set((post.instagram.caption.match(/#[\p{L}\p{N}_]+/gu) ?? []).map((t) => t.slice(1)))];
+  return { title, description, tags };
+}
