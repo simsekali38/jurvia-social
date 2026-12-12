@@ -314,6 +314,25 @@
         "privacy": "unlisted",
         "published_at": "2026-12-11T15:53:59.850Z"
       }
+    },
+    "2026-12-12-gorev-karti": {
+      "instagram": {
+        "media_id": "18149290585587069",
+        "published_at": "2026-12-12T07:10:56.544Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122115531819546574",
+        "published_at": "2026-12-12T07:11:00.282Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7537413686198677504",
+        "published_at": "2026-12-12T07:11:01.426Z"
+      },
+      "youtube": {
+        "video_id": "YATERn06EK8",
+        "privacy": "public",
+        "published_at": "2026-12-12T07:11:06.275Z"
+      }
     }
   }
 }
