@@ -333,6 +333,25 @@
         "privacy": "public",
         "published_at": "2026-12-12T07:11:06.275Z"
       }
+    },
+    "2026-12-13-eksik-ekler": {
+      "instagram": {
+        "media_id": "18088386575532691",
+        "published_at": "2026-12-13T07:11:03.840Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122115834705546574",
+        "published_at": "2026-12-13T07:11:08.714Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7537776108914708480",
+        "published_at": "2026-12-13T07:11:09.739Z"
+      },
+      "youtube": {
+        "video_id": "PUmh8Mf6A8s",
+        "privacy": "public",
+        "published_at": "2026-12-13T07:11:15.126Z"
+      }
     }
   }
 }
