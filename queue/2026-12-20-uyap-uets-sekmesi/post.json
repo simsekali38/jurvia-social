@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-20-uyap-uets-sekmesi",
+  "publish_on": "2026-12-20",
+  "topic": "uyap-uets-sekmesi",
+  "utm_content": "uyap_uets_sekmesi",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "steps",
+      "eyebrow": "Dosya sayfası",
+      "headline": "UYAP / UETS sekmesi\n*dosyada bir arada.*",
+      "steps": [
+        {
+          "title": "Taraf ve safahat",
+          "text": "Eklentiyle aktarılan taraf ve safahat bilgileri sekmede görünür."
+        },
+        {
+          "title": "Tebligatlar",
+          "text": "Dosyanın tebligatları aynı sekmede listelenir."
+        },
+        {
+          "title": "Tebligatı incele",
+          "text": "Her tebligat için dosyaya bağlı bir inceleme görevi açılabilir."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Eklentiyle aktardığınız kayıtlar dosyanın içinde, bir sekmede toplanır.\n\nJurvia'da dosya sayfasında \"UYAP / UETS\" sekmesi bulunur. Eklentiyle aktarılan taraf ve safahat bilgileri ile dosyanın tebligatları bu sekmede birlikte görünür.\n\nTebligatlar ekranından her tebligat için bir \"Tebligatı incele\" görevi açabilirsiniz. Görev dosyaya bağlı kalır ve sekmede listelenir.\n\nLink profilde.\n\n#avukat #hukukbürosu #uyap #uets #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Eklentiyle aktardığınız kayıtlar dosyanın içinde, bir sekmede toplanır.\n\nJurvia'da dosya sayfasında \"UYAP / UETS\" sekmesi bulunur. Eklentiyle aktarılan taraf ve safahat bilgileri ile dosyanın tebligatları bu sekmede birlikte görünür.\n\nTebligatlar ekranından her tebligat için bir \"Tebligatı incele\" görevi açabilirsiniz. Görev dosyaya bağlı kalır ve sekmede listelenir.\n\nUYAP / UETS sekmesini inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

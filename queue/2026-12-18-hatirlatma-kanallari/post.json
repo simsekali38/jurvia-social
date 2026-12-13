@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-18-hatirlatma-kanallari",
+  "publish_on": "2026-12-18",
+  "topic": "hatirlatmalar",
+  "utm_content": "hatirlatma_kanallari",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "list",
+      "eyebrow": "Jurvia hatırlatmalar",
+      "headline": "Hatırlatmalar\n*size uygun kanaldan.*",
+      "items": [
+        {
+          "title": "Uygulama içinde",
+          "text": "Zil ve bildirim kutusunda hatırlatmaları görürsünüz.",
+          "mark": "✓"
+        },
+        {
+          "title": "E-postayla",
+          "text": "Hatırlatmalar e-postayla da gelebilir; müvekkil adı yer almaz.",
+          "mark": "✓"
+        },
+        {
+          "title": "Tarayıcı bildirimiyle",
+          "text": "iPhone'da bildirim için Jurvia ana ekrana eklenir.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Önemli bir günü hatırlamak için bazen bir uyarı yetmez.\n\nJurvia'da duruşma ve keşif gibi etkinlikler için birden fazla hatırlatma kurabilirsiniz; görevler için de hatırlatma gelir. Hatırlatmalar uygulama içinde, e-postayla ve tarayıcı bildirimiyle gelebilir. İsterseniz her sabah günün ajandası gönderilir.\n\nE-posta ve bildirimlerde müvekkil adı veya dosya numarası yer almaz; ayrıntı oturum açınca görünür.\n\nLink profilde.\n\n#avukat #hukukbürosu #avukattakvimi #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Önemli bir günü hatırlamak için bazen bir uyarı yetmez.\n\nJurvia'da duruşma ve keşif gibi etkinlikler için birden fazla hatırlatma kurabilirsiniz; görevler için de hatırlatma gelir. Hatırlatmalar uygulama içinde, e-postayla ve tarayıcı bildirimiyle gelebilir. İsterseniz her sabah günün ajandası gönderilir.\n\nE-posta ve bildirimlerde müvekkil adı veya dosya numarası yer almaz; ayrıntı oturum açınca görünür.\n\nHatırlatmaları inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

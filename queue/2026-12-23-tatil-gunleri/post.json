@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-23-tatil-gunleri",
+  "publish_on": "2026-12-23",
+  "topic": "tatil-gorunumu",
+  "utm_content": "tatil_gunleri",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "list",
+      "eyebrow": "Jurvia takvim",
+      "headline": "Tatil günleri\n*takvimde işaretli.*",
+      "items": [
+        {
+          "title": "Bayram ve tatiller",
+          "text": "İşaretli görünür; yarım gün arifelerde başlangıç saati yazar.",
+          "mark": "✓"
+        },
+        {
+          "title": "Adli tatil şeridi",
+          "text": "Adli tatil dönemi takvimde şerit olarak görünür.",
+          "mark": "✓"
+        },
+        {
+          "title": "Denk gelen kayıtlar",
+          "text": "Tatile denk gelen kayıtlar için takvimde uyarı çıkar.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Bir kaydı planlarken o günün tatil olup olmadığını takvimde görmek işinizi kolaylaştırır.\n\nJurvia takviminde bayram ve tatil günleri işaretli görünür; yarım gün arifelerde başlangıç saati yazar. Adli tatil dönemi takvimde şerit olarak yer alır. Tatile denk gelen kayıtlar için takvimde uyarı çıkar.\n\nHangi tatil türlerinin görüneceğini ayarlardan seçebilirsiniz.\n\nLink profilde.\n\n#avukat #hukukbürosu #avukattakvimi #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Bir kaydı planlarken o günün tatil olup olmadığını takvimde görmek işinizi kolaylaştırır.\n\nJurvia takviminde bayram ve tatil günleri işaretli görünür; yarım gün arifelerde başlangıç saati yazar. Adli tatil dönemi takvimde şerit olarak yer alır. Tatile denk gelen kayıtlar için takvimde uyarı çıkar.\n\nHangi tatil türlerinin görüneceğini ayarlardan seçebilirsiniz.\n\nTakvim özelliğini inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

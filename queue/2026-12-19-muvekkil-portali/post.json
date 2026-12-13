@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-19-muvekkil-portali",
+  "publish_on": "2026-12-19",
+  "topic": "musteri-portali",
+  "utm_content": "muvekkil_portali",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "statement",
+      "eyebrow": "Müvekkil portalı",
+      "headline": "Müvekkiliniz\n*yalnız paylaştığınızı görür.*",
+      "body": "Dosyadaki belgelerden seçtiğinizi müvekkilin portalında yayımlarsınız. Yayımlanmayan belgeler ve iç çalışma notları portalda görünmez."
+    },
+    {
+      "layout": "steps",
+      "eyebrow": "Nasıl çalışır?",
+      "headline": "Seçin, yayımlayın,\n*sonraki adımı yazın.*",
+      "steps": [
+        {
+          "title": "Belgeyi seçin",
+          "text": "Dosyadaki belgelerden paylaşmak istediğinizi seçersiniz."
+        },
+        {
+          "title": "Portalda yayımlayın",
+          "text": "Müvekkil yalnız kendisiyle paylaşılan dosyaları ve belgeleri görür."
+        },
+        {
+          "title": "Sonraki adım notu",
+          "text": "Belgenin sürümü ve eklediğiniz not belgenin yanında görünür."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Müvekkille paylaşılan bilgi, sizin seçtiğiniz kadar olmalı.\n\nJurvia'da dosyadaki belgelerden seçtiğinizi müvekkilin portalında yayımlarsınız. Yayımlanmayan belgeler ve iç çalışma notları portalda görünmez. Müvekkil kendi portalında yalnız kendisiyle paylaşılan dosyaları ve yayımlanan belgeleri görür.\n\nYayımlanan belgenin sürümü ve eklediğiniz \"sonraki adım\" notu belgenin yanında yer alır.\n\nKaydırın, akışı adım adım görün.\n\nLink profilde.\n\n#avukat #hukukbürosu #müvekkil #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Müvekkille paylaşılan bilgi, sizin seçtiğiniz kadar olmalı.\n\nJurvia'da dosyadaki belgelerden seçtiğinizi müvekkilin portalında yayımlarsınız. Yayımlanmayan belgeler ve iç çalışma notları portalda görünmez. Müvekkil kendi portalında yalnız kendisiyle paylaşılan dosyaları ve yayımlanan belgeleri görür.\n\nYayımlanan belgenin sürümü ve eklediğiniz \"sonraki adım\" notu belgenin yanında yer alır.\n\nKaydırın, akışı adım adım görün.\n\nMüvekkil portalını inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}
