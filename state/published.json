@@ -352,6 +352,25 @@
         "privacy": "public",
         "published_at": "2026-12-13T07:11:15.126Z"
       }
+    },
+    "2026-12-14-belge-tablosu": {
+      "instagram": {
+        "media_id": "17961549966299916",
+        "published_at": "2026-12-14T07:10:54.217Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122116141605546574",
+        "published_at": "2026-12-14T07:10:57.732Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7538138453654364160",
+        "published_at": "2026-12-14T07:10:59.363Z"
+      },
+      "youtube": {
+        "video_id": "ufHvQFD1AJs",
+        "privacy": "public",
+        "published_at": "2026-12-14T07:11:05.378Z"
+      }
     }
   }
 }
