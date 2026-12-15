@@ -371,6 +371,25 @@
         "privacy": "public",
         "published_at": "2026-12-14T07:11:05.378Z"
       }
+    },
+    "2026-12-15-zaten-olan-evraklar": {
+      "instagram": {
+        "media_id": "18142682968727661",
+        "published_at": "2026-12-15T07:02:38.400Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122116421169546574",
+        "published_at": "2026-12-15T07:02:42.372Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7538498762038538240",
+        "published_at": "2026-12-15T07:02:43.703Z"
+      },
+      "youtube": {
+        "video_id": "xT5Y4qktYT0",
+        "privacy": "public",
+        "published_at": "2026-12-15T07:02:51.052Z"
+      }
     }
   }
 }
