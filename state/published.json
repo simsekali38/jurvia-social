@@ -409,6 +409,25 @@
         "privacy": "public",
         "published_at": "2026-12-16T07:11:51.462Z"
       }
+    },
+    "2026-12-17-erisim-ilkeleri": {
+      "instagram": {
+        "media_id": "18064926158646886",
+        "published_at": "2026-12-17T07:10:57.532Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122117029617546574",
+        "published_at": "2026-12-17T07:11:01.574Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7539225631029469184",
+        "published_at": "2026-12-17T07:11:02.769Z"
+      },
+      "youtube": {
+        "video_id": "Hd3fx1tUHMc",
+        "privacy": "public",
+        "published_at": "2026-12-17T07:11:09.993Z"
+      }
     }
   }
 }
