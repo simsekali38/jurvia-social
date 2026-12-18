@@ -428,6 +428,25 @@
         "privacy": "public",
         "published_at": "2026-12-17T07:11:09.993Z"
       }
+    },
+    "2026-12-18-hatirlatma-kanallari": {
+      "instagram": {
+        "media_id": "18118415249178224",
+        "published_at": "2026-12-18T07:11:14.039Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122117352093546574",
+        "published_at": "2026-12-18T07:11:19.110Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7539588091104251904",
+        "published_at": "2026-12-18T07:11:19.925Z"
+      },
+      "youtube": {
+        "video_id": "QDJ4SplgDes",
+        "privacy": "public",
+        "published_at": "2026-12-18T07:11:27.552Z"
+      }
     }
   }
 }
