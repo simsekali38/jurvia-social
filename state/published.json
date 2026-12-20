@@ -466,6 +466,25 @@
         "privacy": "public",
         "published_at": "2026-12-19T07:11:33.651Z"
       }
+    },
+    "2026-12-20-uyap-uets-sekmesi": {
+      "instagram": {
+        "media_id": "18130130107908281",
+        "published_at": "2026-12-20T07:11:01.652Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122117903913546574",
+        "published_at": "2026-12-20T07:11:06.830Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7540312816319303680",
+        "published_at": "2026-12-20T07:11:08.039Z"
+      },
+      "youtube": {
+        "video_id": "JMfDmSB6fUQ",
+        "privacy": "public",
+        "published_at": "2026-12-20T07:11:14.171Z"
+      }
     }
   }
 }
