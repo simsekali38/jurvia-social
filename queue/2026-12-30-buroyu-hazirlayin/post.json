@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-30-buroyu-hazirlayin",
+  "publish_on": "2026-12-30",
+  "topic": "buro-ayarlari",
+  "utm_content": "buroyu_hazirlayin",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "steps",
+      "eyebrow": "Büro ayarları",
+      "headline": "Büronuzu\n*üç adımda hazırlayın.*",
+      "steps": [
+        {
+          "title": "Çalışma düzeni",
+          "text": "Saat dilimi, hafta başı, çalışma günleri ve mesai aralığını belirleyin."
+        },
+        {
+          "title": "Büro profili",
+          "text": "Unvan, iletişim bilgileri ve logoyu ekleyin."
+        },
+        {
+          "title": "Ortak listeler",
+          "text": "Hukuk alanları gibi seçenekleri tanımlayın; ekip aynı seçeneklerle kayıt açar."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Büro sahibi olarak düzeni bir kez kurduğunuzda ekip aynı zeminde çalışır.\n\nJurvia'da ayarlar sayfasından saat dilimini, hafta başını, çalışma günlerini ve mesai aralığını belirlersiniz. Büro profiline unvan, iletişim bilgileri ve logo eklenir.\n\nHukuk alanları gibi ortak seçenek listeleri büro için tutulur; ekip kayıtları aynı seçeneklerle açar. Ayarlar sayfasındaki genel bakış, eksik kalan ayarları gösterir.\n\nLink profilde.\n\n#avukat #hukukbürosu #büroyönetimi #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Büro sahibi olarak düzeni bir kez kurduğunuzda ekip aynı zeminde çalışır.\n\nJurvia'da ayarlar sayfasından saat dilimini, hafta başını, çalışma günlerini ve mesai aralığını belirlersiniz. Büro profiline unvan, iletişim bilgileri ve logo eklenir.\n\nHukuk alanları gibi ortak seçenek listeleri büro için tutulur; ekip kayıtları aynı seçeneklerle açar. Ayarlar sayfasındaki genel bakış, eksik kalan ayarları gösterir.\n\nBüro özelliklerini inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

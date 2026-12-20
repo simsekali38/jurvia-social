@@ -1,0 +1,56 @@
+{
+  "id": "2026-12-27-hatirlatmayi-yonetin",
+  "publish_on": "2026-12-27",
+  "topic": "hatirlatmalar",
+  "utm_content": "hatirlatmayi_yonetin",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "steps",
+      "eyebrow": "Jurvia hatırlatmalar",
+      "headline": "Hatırlatma geldi,\n*gerisi sizin elinizde.*",
+      "steps": [
+        {
+          "title": "Gördüm deyin",
+          "text": "Hatırlatmayı \"gördüm\" diye işaretleyebilirsiniz."
+        },
+        {
+          "title": "Erteleyin",
+          "text": "Hatırlatmayı daha sonraya erteleyebilirsiniz."
+        },
+        {
+          "title": "Sessiz saat",
+          "text": "Gece saatlerinde sessiz saat uygulanır."
+        }
+      ]
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Neler hatırlatılır?",
+      "headline": "Etkinlikler, görevler\n*ve günün ajandası.*",
+      "items": [
+        {
+          "title": "Birden fazla hatırlatma",
+          "text": "Duruşma ve keşif gibi etkinlikler için birden fazla hatırlatma kurulur.",
+          "mark": "✓"
+        },
+        {
+          "title": "Görevler için de",
+          "text": "Görevlerin hatırlatmaları da gelir.",
+          "mark": "✓"
+        },
+        {
+          "title": "Her sabah ajanda",
+          "text": "İsterseniz her sabah günün ajandası gönderilir.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Hatırlatma geldiğinde ne yapacağınıza siz karar verirsiniz.\n\nJurvia'da bir hatırlatmayı \"gördüm\" diye işaretleyebilir veya erteleyebilirsiniz. Gece saatlerinde sessiz saat uygulanır.\n\nDuruşma ve keşif gibi etkinlikler için birden fazla hatırlatma kurabilirsiniz; görevler için de hatırlatma gelir. İsterseniz her sabah günün ajandası gönderilir.\n\nKaydırın, ayrıntıları görün.\n\nLink profilde.\n\n#avukat #hukukbürosu #avukattakvimi #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Hatırlatma geldiğinde ne yapacağınıza siz karar verirsiniz.\n\nJurvia'da bir hatırlatmayı \"gördüm\" diye işaretleyebilir veya erteleyebilirsiniz. Gece saatlerinde sessiz saat uygulanır.\n\nDuruşma ve keşif gibi etkinlikler için birden fazla hatırlatma kurabilirsiniz; görevler için de hatırlatma gelir. İsterseniz her sabah günün ajandası gönderilir.\n\nKaydırın, ayrıntıları görün.\n\nHatırlatmaları inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

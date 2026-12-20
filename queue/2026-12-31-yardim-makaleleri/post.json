@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-31-yardim-makaleleri",
+  "publish_on": "2026-12-31",
+  "topic": "yardim",
+  "utm_content": "yardim_makaleleri",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "list",
+      "eyebrow": "Yardım merkezi",
+      "headline": "Makaleyi bulun,\n*yazdırın veya saklayın.*",
+      "items": [
+        {
+          "title": "Arama",
+          "text": "Yardım makalelerinde arama yapabilirsiniz.",
+          "mark": "✓"
+        },
+        {
+          "title": "Yazdırma",
+          "text": "Makaleleri yazdırabilirsiniz.",
+          "mark": "✓"
+        },
+        {
+          "title": "PDF olarak kaydetme",
+          "text": "Makaleleri PDF olarak kaydedebilirsiniz.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Bir ekranın nasıl kullanıldığını öğrenmek için aradığınız makale uygulamanın içinde.\n\nJurvia'daki yardım merkezinde ekranları anlatan makaleler bulunur. Makalelerde arama yapabilir, makaleleri yazdırabilir veya PDF olarak kaydedebilirsiniz.\n\nEkranlardaki yardım simgesi ise doğrudan o ekranın makalesini açar.\n\nLink profilde.\n\n#avukat #hukukbürosu #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Bir ekranın nasıl kullanıldığını öğrenmek için aradığınız makale uygulamanın içinde.\n\nJurvia'daki yardım merkezinde ekranları anlatan makaleler bulunur. Makalelerde arama yapabilir, makaleleri yazdırabilir veya PDF olarak kaydedebilirsiniz.\n\nEkranlardaki yardım simgesi ise doğrudan o ekranın makalesini açar.\n\nJurvia'yı inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

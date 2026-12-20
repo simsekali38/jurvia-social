@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-25-dort-paket",
+  "publish_on": "2026-12-25",
+  "topic": "fiyatlar",
+  "utm_content": "dort_paket",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "grid",
+      "eyebrow": "Jurvia paketleri",
+      "headline": "Dört paket,\n*işinizle birlikte büyür.*",
+      "cards": [
+        {
+          "title": "Başlangıç",
+          "text": "İşlerinizi düzenlemek için."
+        },
+        {
+          "title": "Uzman",
+          "text": "İşinizi derinlemesine yönetmek için."
+        },
+        {
+          "title": "Ekip",
+          "text": "Ekiple çalışmak için."
+        },
+        {
+          "title": "Kurumsal",
+          "text": "Kurumsal ihtiyaçlar için; teklif hazırlanır."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Hangi paketin size uygun olduğu, nasıl çalıştığınıza bağlı.\n\nJurvia'da dört paket var: Başlangıç, Uzman, Ekip ve Kurumsal. Paketler özellik ekleyerek büyür. Başlangıç işlerinizi düzenlemek, Uzman işinizi derinlemesine yönetmek, Ekip ekiple çalışmak içindir. Kurumsal için teklif hazırlanır.\n\nUYAP/UETS eklentisiyle aktarım her pakette vardır. Ücret büro aboneliği olarak alınır; büroya ek iç kullanıcı eklenebilir.\n\nÜcretli kullanım yakında başlıyor; şimdilik paketler sayfasından erken erişim başvurusu yapabilirsiniz.\n\nLink profilde.\n\n#avukat #hukukbürosu #hukukteknolojisi #jurvia"
+  },
+  "linkedin": {
+    "text": "Hangi paketin size uygun olduğu, nasıl çalıştığınıza bağlı.\n\nJurvia'da dört paket var: Başlangıç, Uzman, Ekip ve Kurumsal. Paketler özellik ekleyerek büyür. Başlangıç işlerinizi düzenlemek, Uzman işinizi derinlemesine yönetmek, Ekip ekiple çalışmak içindir. Kurumsal için teklif hazırlanır.\n\nUYAP/UETS eklentisiyle aktarım her pakette vardır. Ücret büro aboneliği olarak alınır; büroya ek iç kullanıcı eklenebilir.\n\nÜcretli kullanım yakında başlıyor; şimdilik paketler sayfasından erken erişim başvurusu yapabilirsiniz.\n\nPaketleri inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

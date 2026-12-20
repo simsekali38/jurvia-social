@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-28-portalda-neler-gorunur",
+  "publish_on": "2026-12-28",
+  "topic": "musteri-portali",
+  "utm_content": "portalda_neler_gorunur",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "list",
+      "eyebrow": "Müvekkil portalı",
+      "headline": "Daveti kabul eden müvekkil\n*neyi görür?*",
+      "items": [
+        {
+          "title": "Yayımlanan gelişmeler",
+          "text": "Yalnız kendisine yayımlanan gelişmeleri görür.",
+          "mark": "✓"
+        },
+        {
+          "title": "Seçili belge sürümleri",
+          "text": "Avukatın seçtiği belge sürümleri portalda yer alır.",
+          "mark": "✓"
+        },
+        {
+          "title": "Sonraki adım notu",
+          "text": "Avukatın eklediği not belgenin yanında görünür.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Müvekkiliniz portala girdiğinde ne göreceğini bilmek ister misiniz?\n\nJurvia'da daveti kabul eden müvekkil yalnız kendisine yayımlanan gelişmeleri ve seçili belge sürümlerini görür. Yayımlanan belgenin sürümü ve eklediğiniz \"sonraki adım\" notu belgenin yanında yer alır.\n\nYayımlamadığınız belgeler ve iç çalışma notları portalda görünmez. Temel paylaşım Başlangıç paketinin kapsamındadır.\n\nLink profilde.\n\n#avukat #hukukbürosu #müvekkil #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Müvekkiliniz portala girdiğinde ne göreceğini bilmek ister misiniz?\n\nJurvia'da daveti kabul eden müvekkil yalnız kendisine yayımlanan gelişmeleri ve seçili belge sürümlerini görür. Yayımlanan belgenin sürümü ve eklediğiniz \"sonraki adım\" notu belgenin yanında yer alır.\n\nYayımlamadığınız belgeler ve iç çalışma notları portalda görünmez. Temel paylaşım Başlangıç paketinin kapsamındadır.\n\nMüvekkil portalını inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}
