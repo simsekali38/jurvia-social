@@ -485,6 +485,25 @@
         "privacy": "public",
         "published_at": "2026-12-20T07:11:14.171Z"
       }
+    },
+    "2026-12-21-buro-ayarlari": {
+      "instagram": {
+        "media_id": "18662082166034367",
+        "published_at": "2026-12-21T07:11:16.027Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122118173289546574",
+        "published_at": "2026-12-21T07:11:19.902Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7540675257989427200",
+        "published_at": "2026-12-21T07:11:20.702Z"
+      },
+      "youtube": {
+        "video_id": "nPtw2igt-QU",
+        "privacy": "public",
+        "published_at": "2026-12-21T07:11:27.427Z"
+      }
     }
   }
 }
