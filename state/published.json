@@ -504,6 +504,25 @@
         "privacy": "public",
         "published_at": "2026-12-21T07:11:27.427Z"
       }
+    },
+    "2026-12-22-yardim-merkezi": {
+      "instagram": {
+        "media_id": "17975680146197561",
+        "published_at": "2026-12-22T07:11:15.657Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122118433677546574",
+        "published_at": "2026-12-22T07:11:19.564Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7541037648451272705",
+        "published_at": "2026-12-22T07:11:21.588Z"
+      },
+      "youtube": {
+        "video_id": "acL1BAxDMjo",
+        "privacy": "public",
+        "published_at": "2026-12-22T07:11:28.231Z"
+      }
     }
   }
 }
