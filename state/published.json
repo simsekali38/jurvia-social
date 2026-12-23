@@ -523,6 +523,25 @@
         "privacy": "public",
         "published_at": "2026-12-22T07:11:28.231Z"
       }
+    },
+    "2026-12-23-tatil-gunleri": {
+      "instagram": {
+        "media_id": "17885607744543275",
+        "published_at": "2026-12-23T07:11:02.528Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122118684549546574",
+        "published_at": "2026-12-23T07:11:06.409Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7541399978569650176",
+        "published_at": "2026-12-23T07:11:07.764Z"
+      },
+      "youtube": {
+        "video_id": "GUPJ-s3pIAE",
+        "privacy": "public",
+        "published_at": "2026-12-23T07:11:16.097Z"
+      }
     }
   }
 }
