@@ -561,6 +561,25 @@
         "privacy": "public",
         "published_at": "2026-12-24T07:11:37.724Z"
       }
+    },
+    "2026-12-25-dort-paket": {
+      "instagram": {
+        "media_id": "18135766037309999",
+        "published_at": "2026-12-25T07:11:05.900Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122119162401546574",
+        "published_at": "2026-12-25T07:11:11.797Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7542124779072557056",
+        "published_at": "2026-12-25T07:11:13.649Z"
+      },
+      "youtube": {
+        "video_id": "4RUBzdNzCn0",
+        "privacy": "public",
+        "published_at": "2026-12-25T07:11:21.139Z"
+      }
     }
   }
 }
