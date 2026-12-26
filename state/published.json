@@ -580,6 +580,25 @@
         "privacy": "public",
         "published_at": "2026-12-25T07:11:21.139Z"
       }
+    },
+    "2026-12-26-genis-bakis": {
+      "instagram": {
+        "media_id": "18094988909687133",
+        "published_at": "2026-12-26T07:10:56.375Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122119402515546574",
+        "published_at": "2026-12-26T07:11:00.074Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7542487117096972288",
+        "published_at": "2026-12-26T07:11:01.711Z"
+      },
+      "youtube": {
+        "video_id": "5g_ddILiC10",
+        "privacy": "public",
+        "published_at": "2026-12-26T07:11:07.837Z"
+      }
     }
   }
 }
