@@ -599,6 +599,25 @@
         "privacy": "public",
         "published_at": "2026-12-26T07:11:07.837Z"
       }
+    },
+    "2026-12-27-hatirlatmayi-yonetin": {
+      "instagram": {
+        "media_id": "18119708941862885",
+        "published_at": "2026-12-27T07:11:09.151Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122119623717546574",
+        "published_at": "2026-12-27T07:11:15.740Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:ugcPost:7542849570469404672",
+        "published_at": "2026-12-27T07:11:17.282Z"
+      },
+      "youtube": {
+        "video_id": "wngfc_soK_4",
+        "privacy": "public",
+        "published_at": "2026-12-27T07:11:27.142Z"
+      }
     }
   }
 }
