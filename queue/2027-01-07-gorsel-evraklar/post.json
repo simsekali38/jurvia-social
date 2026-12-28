@@ -1,0 +1,37 @@
+{
+  "id": "2027-01-07-gorsel-evraklar",
+  "publish_on": "2027-01-07",
+  "topic": "belgeler",
+  "utm_content": "gorsel_evraklar",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "list",
+      "eyebrow": "Jurvia belgeler",
+      "headline": "TIFF, JPG, PNG:\n*görsel evrak da dosyada.*",
+      "items": [
+        {
+          "title": "Dosyada saklanır",
+          "text": "UYAP'tan gelen TIFF, JPG ve PNG evraklar dosyada saklanır.",
+          "mark": "✓"
+        },
+        {
+          "title": "Ekranda önizleme",
+          "text": "JPG ve PNG evraklar ekranda önizlenir.",
+          "mark": "✓"
+        },
+        {
+          "title": "TIFF indirilir",
+          "text": "TIFF evraklar indirilir.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "UYAP'tan gelen evrakların hepsi DOCX ya da PDF değildir.\n\nJurvia'da UYAP'tan gelen TIFF, JPG ve PNG evraklar da dosyada saklanır. JPG ve PNG evraklar ekranda önizlenir; TIFF evraklar indirilir.\n\nBelgeler dosyayla bağlantılı tutulur, böylece hangi biçimde gelirse gelsin evrak ilgili dosyanın içinde kalır.\n\nLink profilde.\n\n#avukat #hukukbürosu #uyap #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "UYAP'tan gelen evrakların hepsi DOCX ya da PDF değildir.\n\nJurvia'da UYAP'tan gelen TIFF, JPG ve PNG evraklar da dosyada saklanır. JPG ve PNG evraklar ekranda önizlenir; TIFF evraklar indirilir.\n\nBelgeler dosyayla bağlantılı tutulur, böylece hangi biçimde gelirse gelsin evrak ilgili dosyanın içinde kalır.\n\nBelgeleri inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

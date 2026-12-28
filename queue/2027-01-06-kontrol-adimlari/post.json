@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-06-kontrol-adimlari",
+  "publish_on": "2027-01-06",
+  "topic": "gorevler",
+  "utm_content": "kontrol_adimlari",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "steps",
+      "eyebrow": "Jurvia görevler",
+      "headline": "Görevi açın,\n*adım adım ilerleyin.*",
+      "steps": [
+        {
+          "title": "Tanımlayın",
+          "text": "Başlığı, beklenen sonucu ve ilgili etkinliği yazın."
+        },
+        {
+          "title": "Sorumlu ve son tarih",
+          "text": "Görevin sorumlusunu ve son tarihini belirleyin."
+        },
+        {
+          "title": "Kontrol edin",
+          "text": "Kontrol adımlarıyla işi gözden geçirin; devam işi ayrıca açılır."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Bir görev ne kadar açık tanımlanırsa o kadar rahat izlenir.\n\nJurvia'da görevde başlık, beklenen sonuç, ilgili etkinlik, sorumlu, son tarih ve kontrol adımları bulunur.\n\nİş tamamlandığında kontrol edilir; devam işi gerekirse ayrıca açılır. Etkinliklere bağlı hazırlık görevleri, sorumlular ve son tarihler birlikte izlenir.\n\nLink profilde.\n\n#avukat #hukukbürosu #görevtakibi #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Bir görev ne kadar açık tanımlanırsa o kadar rahat izlenir.\n\nJurvia'da görevde başlık, beklenen sonuç, ilgili etkinlik, sorumlu, son tarih ve kontrol adımları bulunur.\n\nİş tamamlandığında kontrol edilir; devam işi gerekirse ayrıca açılır. Etkinliklere bağlı hazırlık görevleri, sorumlular ve son tarihler birlikte izlenir.\n\nGörevleri inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

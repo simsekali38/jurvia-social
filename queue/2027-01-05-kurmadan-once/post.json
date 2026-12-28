@@ -1,0 +1,38 @@
+{
+  "id": "2027-01-05-kurmadan-once",
+  "publish_on": "2027-01-05",
+  "topic": "gizlilik",
+  "utm_content": "kurmadan_once",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "grid",
+      "eyebrow": "Eklenti ve gizlilik",
+      "headline": "Eklentiyi kurmadan önce\n*bilmeniz gerekenler.*",
+      "cards": [
+        {
+          "title": "Chrome Web Store",
+          "text": "Eklenti Chrome Web Store'dan kurulur."
+        },
+        {
+          "title": "Zorunlu değil",
+          "text": "Eklentiyi kullanmak zorunlu değildir."
+        },
+        {
+          "title": "Şifre okunmaz",
+          "text": "Kullanıcı adı, şifre, e-imza PIN'i ve çerezler okunmaz."
+        },
+        {
+          "title": "Sizin hesabınız",
+          "text": "Kayıtlar yalnız Jurvia hesabınıza ve seçtiğiniz dosyaya gider."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Eklentiyi kurmadan önce neyle karşılaşacağınızı bilmek istersiniz.\n\nJurvia · UYAP + UETS eklentisi Chrome Web Store'dan kurulur ve kullanmak zorunlu değildir. Eklenti UYAP/UETS kullanıcı adınızı, şifrenizi, e-imza PIN'inizi ve çerezleri okumaz, saklamaz, göndermez.\n\nAktardığınız kayıtlar yalnız giriş yaptığınız Jurvia hesabına ve seçtiğiniz dosyaya gider.\n\nLink profilde.\n\n#avukat #hukukbürosu #uyap #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Eklentiyi kurmadan önce neyle karşılaşacağınızı bilmek istersiniz.\n\nJurvia · UYAP + UETS eklentisi Chrome Web Store'dan kurulur ve kullanmak zorunlu değildir. Eklenti UYAP/UETS kullanıcı adınızı, şifrenizi, e-imza PIN'inizi ve çerezleri okumaz, saklamaz, göndermez.\n\nAktardığınız kayıtlar yalnız giriş yaptığınız Jurvia hesabına ve seçtiğiniz dosyaya gider.\n\nGizlilik ilkelerini inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

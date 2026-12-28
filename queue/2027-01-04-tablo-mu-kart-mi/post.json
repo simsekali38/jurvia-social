@@ -1,0 +1,43 @@
+{
+  "id": "2027-01-04-tablo-mu-kart-mi",
+  "publish_on": "2027-01-04",
+  "topic": "dosyalar",
+  "utm_content": "tablo_mu_kart_mi",
+  "theme": "light",
+  "slides": [
+    {
+      "layout": "statement",
+      "eyebrow": "Dosyalar",
+      "headline": "Tablo mu, kart mı?\n*Düzeni siz seçin.*",
+      "body": "Dosyalar sayfasında tablo ve kart görünümü arasında geçebilir, dosyalarınızı gruplayabilirsiniz."
+    },
+    {
+      "layout": "list",
+      "eyebrow": "Dosyanın içinde",
+      "headline": "Açtığınız dosyada\n*her şey bir arada.*",
+      "items": [
+        {
+          "title": "Takvim ve görevler",
+          "text": "Dosyanın takvimi ve görevleri aynı yerde görünür.",
+          "mark": "✓"
+        },
+        {
+          "title": "Evraklar ve tebligatlar",
+          "text": "Dosyanın evrakları ve tebligatları da burada.",
+          "mark": "✓"
+        },
+        {
+          "title": "Taraflar ve gelişmeler",
+          "text": "Taraflar ve dosya gelişmeleri dosya bağlamında tutulur.",
+          "mark": "✓"
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Dosyalarınıza nasıl bakmak istediğinizi siz seçersiniz.\n\nJurvia'nın Dosyalar sayfasında tablo ve kart görünümü arasında geçebilir, dosyaları gruplayabilirsiniz.\n\nBir dosyayı açtığınızda takvimi, görevleri, evrakları ve tebligatları aynı yerde görürsünüz. Taraflar ve dosya gelişmeleri de dosya bağlamında tutulur.\n\nKaydırın, ayrıntıları görün.\n\nLink profilde.\n\n#avukat #hukukbürosu #hukukteknolojisi #jurvia"
+  },
+  "linkedin": {
+    "text": "Dosyalarınıza nasıl bakmak istediğinizi siz seçersiniz.\n\nJurvia'nın Dosyalar sayfasında tablo ve kart görünümü arasında geçebilir, dosyaları gruplayabilirsiniz.\n\nBir dosyayı açtığınızda takvimi, görevleri, evrakları ve tebligatları aynı yerde görürsünüz. Taraflar ve dosya gelişmeleri de dosya bağlamında tutulur.\n\nKaydırın, ayrıntıları görün.\n\nJurvia'yı inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}

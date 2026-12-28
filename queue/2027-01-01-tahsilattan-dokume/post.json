@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-01-tahsilattan-dokume",
+  "publish_on": "2027-01-01",
+  "topic": "mali-hareketler",
+  "utm_content": "tahsilattan_dokume",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "steps",
+      "eyebrow": "Mali hareketler",
+      "headline": "Tahsilattan döküme\n*üç adım.*",
+      "steps": [
+        {
+          "title": "Kaydedin",
+          "text": "Tahsilat ve masraf kayıtlarını Jurvia'da tutun."
+        },
+        {
+          "title": "Seçin",
+          "text": "Müvekkille paylaşmak istediğiniz mali dökümü belirleyin."
+        },
+        {
+          "title": "Yayımlayın",
+          "text": "Uzman ve üzeri paketlerde dökümü müvekkil portalında yayımlayın."
+        }
+      ]
+    }
+  ],
+  "instagram": {
+    "caption": "Tahsilat ve masraf kayıtları dağınık kalmasın.\n\nJurvia'da temel tahsilat ve masraf kaydı Başlangıç paketinin kapsamındadır. Kayıtlarınızı tutarsınız, müvekkille paylaşmak istediğiniz mali dökümü seçersiniz.\n\nUzman ve üzeri paketlerde seçtiğiniz dökümü müvekkil portalında yayımlayabilirsiniz. Müvekkil yalnız kendisine yayımlanan dökümü görür.\n\nLink profilde.\n\n#avukat #hukukbürosu #müvekkil #hukukteknolojisi"
+  },
+  "linkedin": {
+    "text": "Tahsilat ve masraf kayıtları dağınık kalmasın.\n\nJurvia'da temel tahsilat ve masraf kaydı Başlangıç paketinin kapsamındadır. Kayıtlarınızı tutarsınız, müvekkille paylaşmak istediğiniz mali dökümü seçersiniz.\n\nUzman ve üzeri paketlerde seçtiğiniz dökümü müvekkil portalında yayımlayabilirsiniz. Müvekkil yalnız kendisine yayımlanan dökümü görür.\n\nPaketleri inceleyin: {link}\n\n#avukat #hukukteknolojisi"
+  }
+}
