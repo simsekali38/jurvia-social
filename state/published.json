@@ -637,6 +637,25 @@
         "privacy": "public",
         "published_at": "2026-12-28T07:11:13.347Z"
       }
+    },
+    "2026-12-29-inceleme-gorevi": {
+      "instagram": {
+        "media_id": "17884053852564553",
+        "published_at": "2026-12-29T07:11:05.902Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122120090571546574",
+        "published_at": "2026-12-29T07:11:09.374Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7543574319432462336",
+        "published_at": "2026-12-29T07:11:11.050Z"
+      },
+      "youtube": {
+        "video_id": "FkTTzOD3iH4",
+        "privacy": "public",
+        "published_at": "2026-12-29T07:11:18.522Z"
+      }
     }
   }
 }
