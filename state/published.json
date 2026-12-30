@@ -656,6 +656,25 @@
         "privacy": "public",
         "published_at": "2026-12-29T07:11:18.522Z"
       }
+    },
+    "2026-12-30-buroyu-hazirlayin": {
+      "instagram": {
+        "media_id": "18126516085962954",
+        "published_at": "2026-12-30T07:11:18.629Z"
+      },
+      "facebook": {
+        "post_id": "1487199031136927_122120319447546574",
+        "published_at": "2026-12-30T07:11:23.307Z"
+      },
+      "linkedin": {
+        "post_urn": "urn:li:share:7543936764562980865",
+        "published_at": "2026-12-30T07:11:24.677Z"
+      },
+      "youtube": {
+        "video_id": "Mk-IIAXvk5w",
+        "privacy": "public",
+        "published_at": "2026-12-30T07:11:30.824Z"
+      }
     }
   }
 }
